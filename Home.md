@@ -18,3 +18,6 @@ Basically the "telescope" listening for control packages to come in
 
 ## The client
 An Application sending the packages; in this example it's a python application using the keyboard; but it could as well be an android/Iphone app.
+
+## Streaming
+sudo apt-get install vlc
